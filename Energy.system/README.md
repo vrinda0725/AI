@@ -3,6 +3,19 @@ LPU CSE276 CA-1 · Section K3P25OR · G20
 Vrinda (12518126, RK3P25ORB38).
 
 **Prototype status:** This is a reproducible educational benchmark on generated readings, not actual DrivenData or facility data. Injected event labels are used only for scoring; the detector is unsupervised. Human verification has NOT been completed. The report is an AI-assisted draft for the members to run, review, correct, and sign. Do not represent simulated results as measured results.
+# Energy Detection System
+
+**Live Demo:** [Open Energy Detection Dashboard](https://dveuwehuvbrxvckaqx6dxm.streamlit.app/)
+An interactive energy detection dashboard featuring:
+- Energy consumption analysis
+- Anomaly detection
+- Machine learning model comparison
+- Manual verification
+- Interactive charts and visualizations
+
+## Live Application
+Access the deployed application here:
+**https://dveuwehuvbrxvckaqx6dxm.streamlit.app/**
 
 ## macOS / MacBook M5 (Apple Silicon)
 Read START_HERE_MAC.txt. In Finder, extract the ZIP, then:
